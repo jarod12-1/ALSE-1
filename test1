@@ -1,0 +1,6 @@
+#include <stdio.h>
+
+int main() {
+    printf("laura es gai\n");
+    return 0;
+}
